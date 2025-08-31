@@ -1,0 +1,98 @@
+
+#listing {
+  margin-top: 300px;
+  min-height: 100vh;   
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  justify-content: flex-start; 
+  padding: 2rem 1rem; 
+  gap: 1.5rem;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  overflow-y: auto;
+}
+
+
+/* Title styling */
+#lisingtitle {
+   margin-top: 40px;
+   font-size: 2.2rem;
+   font-weight: bold;
+   text-align: center;   /* keep it inside form */
+   color: rgb(30, 43, 82);
+   text-shadow: 1px 2px 6px rgba(0, 0, 0, 0.3);
+   margin-bottom: 0.5rem;  
+   word-wrap: break-word; /* prevent overflow */
+}
+
+/* Form box */
+#listing form {
+   background: #fff;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 400px;  /* keep it responsive */
+  box-sizing: border-box;
+}
+
+/* Input groups */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.list label {
+  font-size: 0.95rem;
+  color: #444;
+  font-weight: 500;
+}
+
+.list input,
+.list textarea {
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+  resize: none; /* keeps textarea neat */
+}
+
+.list input:focus,
+.list textarea:focus {
+  border-color: #4facfe;
+  box-shadow: 0 0 6px rgba(79, 172, 254, 0.5);
+}
+
+/* Button */
+#listingbtn {
+   padding: 0.8rem;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#listingbtn:hover {
+  background: linear-gradient(135deg, #00f2fe, #4facfe);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
